@@ -83,7 +83,10 @@ body {
     padding: 2.5rem;
 }
 
-.nav p{
+.shop{
+    text-decoration: none;
+    color: var(--text-color);
+    cursor: pointer;
     font-weight: 800;
 }
 
@@ -228,6 +231,12 @@ footer .btn{
 }*/
 
 
+/* .shop{
+    text-decoration: none;
+    color: var(--text-color);
+    cursor: pointer;
+} */
+
 /* For Men's Outerwear */
 
 
@@ -326,7 +335,7 @@ footer .btn{
         padding: 2.5rem;
     }
 
-    .upperHeader a {
+    .backbtn{
         display: none;
     }
 
