@@ -4,17 +4,57 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home - SHOP</title>
+    <link rel="shortcut icon" href="./images/favicon.png" type="image/x-icon">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header>
         <div class="nav">
             <input type="checkbox" id="hamburger">
-            <label for="hamburger" class="sidebar"></label>
+            <label for="hamburger" class="hamburger-box">
+                
+                <span></span><span></span><span></span>
+            
+            </label>
+            <div class="sidebar">
+                <ul>
+                    <li><a href="./mens_outerwear.html">Men's Outerwear</a></li>
+                    <li><a href="./ladies_outerwear.html">Ladies Outerwear</a></li>
+                    <li><a href="./mens_tshirts.html">Men's T-Shirts</a></li>
+                    <li><a href="./ladies_tshirts.html">Ladies T-Shirts</a></li>
+                </ul>
+            </div>
+            
+
+            <label for="hamburger" class="close"></label>
 
             <p>S H O P</p>
+            <div class="cart">
+                <img src="./images/cart.svg" alt="cart img">
+                <p class="badge">3</p>
+            </div>
+        </div>
+        <div class="desktopnav">
+            <div class="upperHeader">
+            <a href="" class="btn"><-</a>
+            
+            <p class="shop">S H O P</p>
+            <div class="cart">
+                <img src="./images/cart.svg" alt="cart img">
+                <p class="badge">3</p>
+            </div>
+        </div>
+        <div class="lowerHeader">
 
-            <img src="./images/cart.svg" alt="cart img">
+            <div class="desktop-sidebar">
+                <ul>
+                    <li><a href="./mens_outerwear.html">Men's Outerwear</a></li>
+                    <li><a href="./ladies_outerwear.html">Ladies Outerwear</a></li>
+                    <li><a href="./mens_tshirts.html">Men's T-Shirts</a></li>
+                    <li><a href="./ladies_tshirts.html">Ladies T-Shirts</a></li>
+                </ul>
+            </div>
+        </div>
         </div>
     </header>
     <main>
@@ -22,29 +62,31 @@
             <div class="item">
                 <img src="./images/mens_outerwear.jpg" alt="">
                 <p>Men's Outerwear</p>
-                <a href="" class="btn">SHOP NOW</a>
+                <a href="./mens_outerwear.html" class="btn">SHOP NOW</a>
             </div>
             <div class="item">
                 <img src="./images/ladies_outerwear.jpg" alt="">
-                <p>Men's Outerwear</p>
-                <a href="" class="btn">SHOP NOW</a>
+                <p>Ladies Outerwear</p>
+                <a href="./ladies_outerwear.html" class="btn">SHOP NOW</a>
             </div>
             <div class="item">
                 <div class="tshirtContainer">
                     <div class="tshirts">
                         <img src="./images/mens_tshirts.jpg" alt="">
                         <p>Men's T-Shirts</p>
-                        <a href="" class="btn">SHOP NOW</a>
+                        <a href="./mens_tshirts.html" class="btn">SHOP NOW</a>
                     </div>
                     <div class="tshirts">
                         <img src="./images/ladies_tshirts.jpg" alt="">
                         <p>Ladies T-Shirts</p>
-                        <a href="" class="btn">SHOP NOW</a>
+                        <a href="./ladies_tshirts.html" class="btn">SHOP NOW</a>
                     </div>
                 </div>
             </div>
         </div>
     </main>
-    <footer></footer>
+    <footer>
+        
+    </footer>
 </body>
 </html>

@@ -1,4 +1,4 @@
-*{ 
+*, *::after, *::before{ 
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -13,6 +13,7 @@ html {
 }
 
 body {
+    
     width: 100%;
     min-height: 100vh;
     color: var(--text-color);
@@ -44,6 +45,7 @@ body {
     justify-content: center;
     align-items: center;
     row-gap: 2.5rem;
+    width: 100%;
 }
 
 .tshirts {
@@ -72,8 +74,323 @@ body {
 }
 
 .nav {
+    position: relative;
     display: flex;
+    /* flex-direction: row; */
     justify-content: space-between;
     align-items: center;
-    height: 5rem;
+    height: 6rem;
+    padding: 2.5rem;
+}
+
+.nav p{
+    font-weight: 800;
+}
+
+.cart{
+    display: flex;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    /* padding : 0.3rem; */
+    /* min-height: 100%; */
+}
+
+.cart img {
+    transform: scale(1.1);
+}
+
+.badge {
+    display: flex;
+    justify-content: center;
+    position : absolute;
+    top : -9px;
+    right : -8px;
+    border : 1px solid black;
+    border-radius: 50px; 
+    color : white;
+    background-color: var(--text-color);
+    width: 20px;
+    min-height: 20px;
+    font-size: 1.4rem;
+    
+}
+
+.sidebar {
+    /* display: none; */
+    position: fixed;
+    background-color: white;
+    width: 48vw;
+    min-height: 100vh;
+    top : 0;
+    left : -3000px;
+    box-shadow: none;
+    transition: left 0.2s ease;
+    /* display: flex; */
+}
+
+.close {
+    position : fixed;
+    inset: 0;
+    opacity: 0;
+    pointer-events: none;
+}
+
+
+.sidebar a {
+    text-decoration: none;
+    color : var(--text-color);
+}
+
+.sidebar ul {
+    margin-top: 2rem;
+    list-style-type: none;
+}
+
+.sidebar li {
+    font-size: 1.2rem;
+    padding : 1.3rem 1.5rem;
+    font-weight: lighter;
+    opacity: 0.7;
+    cursor: pointer;
+}
+
+
+.hamburger-box {
+    position: relative;
+    height : 2rem;
+    width: 2rem;
+    display: flex;
+    flex-direction: column;
+    row-gap: 0.3rem;
+    justify-content: center;
+    align-items: center;
+    /* padding : 1rem; */
+}
+
+.hamburger-box span  {
+    width: 100%;
+    min-width: 0.6rem;
+    /* display: flex;
+    flex-direction: column; */
+    /* height : 0.1rem; */
+    /* padding-bottom: 5rem; */
+    background-color : var(--text-color);
+    /* margin: 0.2rem; */
+    padding : 0.1rem;
+}
+
+
+#hamburger:checked + .hamburger-box span {
+    display: none;
+}
+
+#hamburger:checked ~ .sidebar{
+    left : 0;
+    display: block;
+    box-shadow: 10px 10px 10px 25000px rgba(0,0,0,0.5);
+}
+
+#hamburger:checked ~ .close {
+    pointer-events: auto;
+}
+
+#hamburger{
+    display: none;
+}
+
+.desktopnav {
+    display: none;
+}
+
+/* footer{
+    padding-top: 1000px;
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap : 1rem;
+}
+
+footer .btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--text-color);
+    color : white;
+    width: 10rem;
+    font-size: 1.3rem;
+    
+    min-height: 1rem;
+}*/
+
+
+/* For Men's Outerwear */
+
+
+.mainItemContainer {
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap : 1rem;
+    width: 100%;
+}
+
+.itemContainer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+    padding : 1rem;
+    width: 100%;
+}
+
+.items  {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color : var(--text-color);
+    gap : 0.5rem;
+    padding : 1rem;
+}
+
+.section {
+    font-size : 1.5rem;
+}
+
+.itemName {
+    font-size : 1.3rem;
+    font-weight: 800;
+}
+
+.itemPrice, .stock  {
+    color : rgb(81, 96, 57);
+    font-size : 1.3rem;
+}
+
+
+#itemImage {
+    width: 100%;
+    margin-bottom: 1rem;
+    min-height: 100px;
+}
+
+.sectionImage {
+    display: none;
+}
+
+
+@media (min-width : 600px) {
+    .hamburger-box{
+        display: none;
+    }
+    #hamburger {
+        display: none;
+    }
+
+    .nav {
+        display: none;
+    }
+
+
+    .tshirts img, .item > img  {
+        width: 100%;          
+        height: 320px;
+        object-fit: cover;    
+    }
+
+    .desktopnav p{
+        font-weight: 800;
+    }
+
+    .desktopnav{
+        position: relative;
+        display: flex;
+        gap : 1rem;
+        flex-direction: column;
+        margin-bottom: 3rem;
+    }
+
+    .upperHeader {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 1fr;
+        justify-content: center;
+        align-items: center;
+        padding: 2.5rem;
+    }
+
+    .upperHeader a {
+        display: none;
+    }
+
+    
+    .shop {
+        align-self: center;
+        justify-self: center;
+        grid-column: 2/3;
+    }
+
+    .cart {
+        grid-column: 3/4;
+        justify-self: end;
+    }
+
+    .lowerHeader ul{
+        display: flex;
+        justify-content: center;
+        gap : 3rem;
+        font-size: 1.3rem;
+        list-style-type: none;
+    }
+
+    .lowerHeader a {
+        text-decoration: none;
+        color : var(--text-color);
+    }
+
+    .sectionImage {
+        display: block;
+        margin-bottom:2rem;
+        width: 100%;
+        object-fit: cover;
+    }
+    .itemContainer {
+        /* display: grid; */
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: auto;
+        padding : 1rem;
+    }
+    .items {
+        justify-self: center;
+        align-self: center;
+    }
+
+
+
+    /* .nav {
+        display: flex;
+    }
+
+    .sidebar{
+        position: static;
+        left: -10000px;
+        top : 0;
+        display: block;
+        background: transparent;
+    }
+
+    .sidebar ul {
+        display: flex;
+        top : 0;
+        left : 0;
+        position: static;
+    } */
+    
 }
