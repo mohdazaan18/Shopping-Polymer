@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart - SHOP</title>
+    <link rel="shortcut icon" href="./images/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="nav">
+            <input type="checkbox" id="hamburger">
+            <label for="hamburger" class="hamburger-box">
+                
+                <span></span><span></span><span></span>
+            
+            </label>
+            <div class="sidebar">
+                <ul>
+                    <li><a href="./mens_outerwear.html">Men's Outerwear</a></li>
+                    <li><a href="./ladies_outerwear.html">Ladies Outerwear</a></li>
+                    <li><a href="./mens_tshirts.html">Men's T-Shirts</a></li>
+                    <li><a href="./ladies_tshirts.html">Ladies T-Shirts</a></li>
+                </ul>
+            </div>
+            
+
+            <label for="hamburger" class="close"></label>
+            <a href="./index.html" class="shop">
+                S H O P
+            </a>
+            <div class="cart">
+                <a href="./cart.html" class = "cart">
+                    <img src="./images/cart.svg" alt="cart img">
+                    <p class="badge">1</p>
+                </a>
+            </div>
+        </div>
+        <div class="desktopnav">
+            <div class="upperHeader">
+            <a href="" class="backbtn"><-</a>
+            
+            <a href="./index.html" class="shop">
+                S H O P
+            </a>
+            <div class="cart">
+                <a href="./cart.html" class = "cart">
+                    <img src="./images/cart.svg" alt="cart img">
+                    <p class="badge">1</p>
+                </a>
+            </div>
+        </div>
+        <!-- <div class="lowerHeader">
+
+            <div class="desktop-sidebar">
+                <ul>
+                    <li><a href="./mens_outerwear.html">Men's Outerwear</a></li>
+                    <li><a href="./ladies_outerwear.html">Ladies Outerwear</a></li>
+                    <li><a href="./mens_tshirts.html">Men's T-Shirts</a></li>
+                    <li><a href="./ladies_tshirts.html">Ladies T-Shirts</a></li>
+                </ul>
+            </div>
+        </div> -->
+        </div>
+    </header>
+    <main>
+        <div class="mainCartContainer">
+            <div class="yourCart">
+                <p class="cartHeading">Your Cart</p>
+                <p class="addedItems">(1 item)</p>
+            </div>
+            
+            <div class="addedCart">
+                <div class="cartImage">
+                    <img src="./images/mens-outerwear/5.jpg" alt="" class="cartImg">
+                </div>
+                <div class="blocks">
+                    <div class="upperBlock">
+                        <p class="cartProduct">Youtube Ultimate Hooded Sweatshirt</p>
+                        <a href="./index.html" id="crossIcon">
+                            <img src="./images/cross-icon.png" alt="cross-icon">
+                        </a>
+                    </div>
+                    <div class="lowerBlock">
+                        <div class="quantityCart">
+                            <div class="selectItems">
+                                <label for="quantityItems">Qty:</label>
+                                <select id="quantityItems">
+                                    <option value="1" selected>1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5">5</option>
+                                </select>
+                            </div>
+                        
+                        <p class="sizeCart">Size : M</p>
+                        <p class="priceCart">$32.35</p>
+                        </div>
+                    </div> 
+                </div>
+                
+            </div>
+            <div class="totalCart">
+                <p class="totalPrice">Total: $32.35</p>
+                <a href="./checkout.html" class="checkoutbtn">CHECKOUT</a>
+            </div>
+        </div>
+    </main>
+    <footer>
+        
+    </footer>
+</body>
+</html>
