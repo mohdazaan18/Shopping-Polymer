@@ -329,7 +329,7 @@ footer .btn{
     height:20px;
 }
 
-.cart_btn , .checkoutbtn{
+.cart_btn , .checkoutbtn, .placeOrder_btn{
     text-decoration: none;
     display: flex;
     justify-content: center;
@@ -518,6 +518,126 @@ footer .btn{
     align-items: end;
     font-weight: 900;
 }
+
+
+/* Checkout */
+
+.mainCheckoutContainer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap : 1rem;
+}
+
+.checkoutHeading {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap : 1rem;
+}
+
+#email, #country,#phone, #city, #address, #cardholder, #cardname {
+    margin : 1rem 0;
+    width: 100%;
+    border: none;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid  rgba(89, 96, 77, 0.267);
+}
+
+#state, #zip {
+    margin : 1rem 0;
+    margin-right : 1rem;
+    width: 50%;
+    border: none;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid  rgba(89, 96, 77, 0.267);
+}
+
+.paymentDetails {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    margin : 1rem 0;
+}
+
+.formContainer { 
+    display: flex;
+    flex-direction: column;
+}
+
+.formContainer select {
+    width: 100%;
+    border: none;
+    padding-bottom: 0.5rem;
+    background-color: white;
+    border-bottom: 1px solid  rgba(89, 96, 77, 0.267);
+    margin-right : 1rem;
+}
+
+#cvv {
+    border: none;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid  rgba(89, 96, 77, 0.267);
+}
+
+#billing + label {
+    position: absolute;
+    font-weight: 500;
+    margin-bottom: 1rem;
+    padding : 0 1rem; 
+    font-size : 1.3rem;
+}
+
+.statezip {
+    display: flex;
+    width: 100%; 
+}
+
+legend, .paymentInfo p {
+    padding : 2rem 0;
+    font-size: 1.2rem;
+    font-weight: 900;
+}
+
+.checkoutHeading {
+    margin-top : 1.5rem;
+    font-size: 1.5rem;
+}
+
+.optional {
+    font-size: 1.2rem;
+    color : rgb(81, 96, 57);
+}
+
+.extraFields {
+    display: none;
+}
+
+#billing {
+    border : 3px solid rgba(38, 4, 69, 0.97);
+}
+
+#billing:checked ~ .extraFields {
+    display: block;
+}
+
+.perItem, .totalCheckout {
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.perItem p {
+    font-weight: 100;
+}
+
+.totalCheckout p {
+    font-weight: 100;
+}
+
 
 /* Desktop Media Query */
 
@@ -718,6 +838,29 @@ footer .btn{
     .quantityCart {
         gap : 10rem;
     }
+
+
+    /* checkout */
+
+    .mainCheckoutContainer {
+        gap : 3rem;
+    }
+
+    .formContainer {
+        flex-direction: row;
+        gap : 5rem;
+    }
+
+    .placeOrder_btn {
+        position: relative;
+        width: 200px;
+        min-height: 35px;
+        color : var(--text-color);
+        background-color: white;
+        border: 2px solid black;
+        font-size: 1.5rem;
+    }
+     
 }
 
 @media (max-width:360px) {

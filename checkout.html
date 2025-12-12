@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - SHOP</title>
+    <link rel="shortcut icon" href="./images/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="nav">
+            <input type="checkbox" id="hamburger">
+            <label for="hamburger" class="hamburger-box">
+                
+                <span></span><span></span><span></span>
+            
+            </label>
+            <div class="sidebar">
+                <ul>
+                    <li><a href="./mens_outerwear.html">Men's Outerwear</a></li>
+                    <li><a href="./ladies_outerwear.html">Ladies Outerwear</a></li>
+                    <li><a href="./mens_tshirts.html">Men's T-Shirts</a></li>
+                    <li><a href="./ladies_tshirts.html">Ladies T-Shirts</a></li>
+                </ul>
+            </div>
+            
+
+            <label for="hamburger" class="close"></label>
+            <a href="./index.html" class="shop">
+                S H O P
+            </a>
+            <div class="cart">
+                <a href="./cart.html" class = "cart">
+                    <img src="./images/cart.svg" alt="cart img">
+                    <p class="badge">1</p>
+                </a>
+            </div>
+        </div>
+        <div class="desktopnav">
+            <div class="upperHeader">
+            <a href="" class="backbtn"><-</a>
+            
+            <a href="./index.html" class="shop">
+                S H O P
+            </a>
+            <div class="cart">
+                <a href="./cart.html" class = "cart">
+                    <img src="./images/cart.svg" alt="cart img">
+                    <p class="badge">1</p>
+                </a>
+            </div>
+        </div>
+        <!-- <div class="lowerHeader">
+
+            <div class="desktop-sidebar">
+                <ul>
+                    <li><a href="./mens_outerwear.html">Men's Outerwear</a></li>
+                    <li><a href="./ladies_outerwear.html">Ladies Outerwear</a></li>
+                    <li><a href="./mens_tshirts.html">Men's T-Shirts</a></li>
+                    <li><a href="./ladies_tshirts.html">Ladies T-Shirts</a></li>
+                </ul>
+            </div>
+        </div> -->
+        </div>
+    </header>
+    <main>
+        <div class="mainCheckoutContainer">
+            <div class="checkoutHeading">
+                <p>Checkout</p>
+                <p class="optional">Shop is a demo app - form data will not be sent</p>
+            </div>
+            <div class="formContainer">
+                <div class="accountInfo">
+                    <legend>Account Information</legend>
+                    <input type="email" name="email" id="email" placeholder="Email">
+                    <input type="tel" name="phone" id="phone" placeholder="Phone Number">
+                    <legend>Shipping Address</legend>
+                    <input type="text" name="address" id="address" placeholder="Address">
+                    <input type="text" name="city" id="city" placeholder="City">
+                    <div class="statezip">
+                        <input type="text" name="state" id="state" placeholder="State/Province">
+                        <input type="text" name="zip" id="zip" placeholder="Zip/Postal Code">
+                    </div>
+                    <legend>Billing Address</legend>
+                    <input type="checkbox" name="billing" id="billing"> 
+                    <label for="billing">Use different billing address</label>
+                     
+                    <div class="extraFields">
+                        <input type="text" name="address" id="address" placeholder="Address">
+                        <input type="text" name="city" id="city" placeholder="City">
+                        <div class="statezip">
+                            <input type="text" name="state" id="state" placeholder="State/Province">
+                            <input type="text" name="zip" id="zip" placeholder="Zip/Postal Code">
+                        </div>
+                        <select name="country" id="country">
+                            <option value="US" selected>United States</option>
+                            <option value="Canada">Canada</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="paymentInfo">
+                    <legend>Payment Method</legend>
+                    <input type="text" name="cardholder" id="cardholder" placeholder="Cardholder Name">
+                    <input type="text" name="cardname" id="cardname" placeholder="Card Name">
+                    <p>Expiry</p>
+                        <div class="paymentDetails">
+                        <select name="month" id="month">
+                            <option value="Jan" selected>Jan</option>
+                            <option value="Feb">Feb</option>
+                            <option value="Mar">Mar</option>
+                            <option value="Apr">Apr</option>
+                            <option value="May">May</option>
+                            <option value="Jun">Jun</option>
+                            <option value="Jul">Jul</option>
+                            <option value="Aug">Aug</option>
+                            <option value="Sep">Sep</option>
+                            <option value="Oct">Oct</option>
+                            <option value="Nov">Nov</option>
+                            <option value="Dec">Dec</option>
+                        </select>
+                        <select name="year" id="year">
+                            <option value="2016" selected>2016</option>
+                            <option value="2017">2017</option>
+                            <option value="2018">2018</option>
+                            <option value="2019">2019</option>
+                            <option value="2020">2020</option>
+                            <option value="2021">2021</option>
+                            <option value="2022">2022</option>
+                            <option value="2023">2023</option>
+                            <option value="2024">2024</option>
+                            <option value="2025">2025</option>
+                            <option value="2026">2026</option>
+                        </select>
+                        <input type="text" name="cvv" id="cvv" placeholder="CVV"> 
+                    </div>
+                    <legend>Order Summary</legend>
+                    <div class="perItem">
+                        <p>YouTube Ultimate Hooded Sweatshirt</p>
+                        <p>$32.35</p>
+                    </div>
+                    <div class="totalCheckout">
+                        <p>Total</p>
+                        <p>$32.35</p>
+                    </div>
+                    <a href="./index.html" class="placeOrder_btn">PLACE ORDER</a>
+                </div>
+            </div>
+           
+        </div>
+    </main>
+    <footer>
+        
+    </footer>
+</body>
+</html>
