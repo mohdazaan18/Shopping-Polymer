@@ -651,6 +651,11 @@ legend, .paymentInfo p {
     margin: 1.5rem 0;
 }
 
+.currentSelect {
+    border-bottom: 2px solid var(--text-color);
+    padding-bottom: 0.8rem;
+}
+
 
 #hiddenCountry {
     display: none;
