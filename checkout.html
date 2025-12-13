@@ -72,38 +72,53 @@
             </div>
             <div class="formContainer">
                 <div class="accountInfo">
-                    <legend>Account Information</legend>
-                    <input type="email" name="email" id="email" placeholder="Email">
-                    <input type="tel" name="phone" id="phone" placeholder="Phone Number">
-                    <legend>Shipping Address</legend>
-                    <input type="text" name="address" id="address" placeholder="Address">
-                    <input type="text" name="city" id="city" placeholder="City">
-                    <div class="statezip">
-                        <input type="text" name="state" id="state" placeholder="State/Province">
-                        <input type="text" name="zip" id="zip" placeholder="Zip/Postal Code">
+                    <div class="infoAcc">
+                        <legend>Account Information</legend>
+                        <input type="email" name="email" id="email" placeholder="Email">
+                        <input type="tel" name="phone" id="phone" placeholder="Phone Number">
                     </div>
-                    <legend>Billing Address</legend>
-                    <input type="checkbox" name="billing" id="billing"> 
-                    <label for="billing">Use different billing address</label>
-                     
-                    <div class="extraFields">
+                    <div class="shippingAdd">
+                        <legend>Shipping Address</legend>
                         <input type="text" name="address" id="address" placeholder="Address">
                         <input type="text" name="city" id="city" placeholder="City">
                         <div class="statezip">
                             <input type="text" name="state" id="state" placeholder="State/Province">
                             <input type="text" name="zip" id="zip" placeholder="Zip/Postal Code">
                         </div>
-                        <select name="country" id="country">
-                            <option value="US" selected>United States</option>
-                            <option value="Canada">Canada</option>
+                        <label for="country" id="hiddenCountry">Country</label>
+                        <select name="country" id="country" class="countryOutsideBox">
+                                <option value="US" selected>United States</option>
+                                <option value="Canada">Canada</option>
                         </select>
+                    </div>
+                    <div class="billingAdd">
+                        <legend>Billing Address</legend>
+                        <input type="checkbox" name="billing" id="billing"> 
+                        <label for="billing">Use different billing address</label>
+                        
+                        <div class="extraFields">
+                            <input type="text" name="address" id="address" placeholder="Address">
+                            <input type="text" name="city" id="city" placeholder="City">
+                            <div class="statezip">
+                                <input type="text" name="state" id="state" placeholder="State/Province">
+                                <input type="text" name="zip" id="zip" placeholder="Zip/Postal Code">
+                            </div>
+                            <label for="country" id="countryTitle">Country</label>
+                            <select name="country" id="country">
+                                <option value="US" selected>United States</option>
+                                <option value="Canada">Canada</option>
+                            </select>
+                        </div>
                     </div>
                 </div>
                 <div class="paymentInfo">
-                    <legend>Payment Method</legend>
-                    <input type="text" name="cardholder" id="cardholder" placeholder="Cardholder Name">
-                    <input type="text" name="cardname" id="cardname" placeholder="Card Name">
-                    <p>Expiry</p>
+                    <div class="paymentMethod">
+                        <legend>Payment Method</legend>
+                        <input type="text" name="cardholder" id="cardholder" placeholder="Cardholder Name">
+                        <input type="text" name="cardname" id="cardname" placeholder="Card Name">
+                    </div>
+                    <div class="expiryDiv">
+                        <p>Expiry</p>
                         <div class="paymentDetails">
                         <select name="month" id="month">
                             <option value="Jan" selected>Jan</option>
@@ -134,23 +149,30 @@
                         </select>
                         <input type="text" name="cvv" id="cvv" placeholder="CVV"> 
                     </div>
-                    <legend>Order Summary</legend>
-                    <div class="perItem">
-                        <p>YouTube Ultimate Hooded Sweatshirt</p>
-                        <p>$32.35</p>
                     </div>
-                    <div class="totalCheckout">
-                        <p>Total</p>
-                        <p>$32.35</p>
+                    <div class="orderSummary">
+                        
+                        <legend>Order Summary</legend>
+                        <div class="perItem">
+                            <p>YouTube Ultimate Hooded Sweatshirt</p>
+                            <p>$32.35</p>
+                        </div>
+                        <div class="totalCheckout">
+                            <p>Total</p>
+                            <p>$32.35</p>
+                        </div>
+                        <a href="./index.html" class="placeOrder_btn">PLACE ORDER</a>
                     </div>
-                    <a href="./index.html" class="placeOrder_btn">PLACE ORDER</a>
                 </div>
-            </div>
-           
+            </div>     
+       
         </div>
     </main>
     <footer>
-        
+        <div class="checkoutFooter">
+            <p id="madeby">Made by Azaan</p>
+            <a href="./index.html" class="demo">DEMO ONLY</a>
+        </div>
     </footer>
 </body>
 </html>
